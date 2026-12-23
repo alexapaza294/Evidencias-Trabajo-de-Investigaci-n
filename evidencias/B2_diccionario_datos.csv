@@ -1,0 +1,60 @@
+archivo,variable,descripción,tipo,unidad,dominio,faltante
+Cotejo_CVE_fase2.csv,CVE,identificador de vulnerabilidad,cadena,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,Paquete,paquete normalizado,cadena,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,Versión,versión evaluada,cadena,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,Herramientas,detectores que reportaron la combinación,cadena,registro,"DC, DC,Grype, Grype",celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,Entornos,número de entornos asociados,entero,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,Modelos asociados,número de modelos vinculados,entero,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,CVSS del lote,puntaje común del lote,real,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,GitHub PyPI,clasificación según el rango publicado,cadena,registro,"Dentro, Fuera, Sin ficha coincidente",celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,Rangos GHSA,intervalos de versiones del aviso,cadena,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,Enlace GHSA,dirección del aviso GHSA,cadena,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,OSV versión exacta,resultado de la consulta por versión,cadena,registro,"Devuelto, Sin coincidencia",celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,Enlace OSV,dirección del aviso OSV,cadena,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,NVD (enlace),dirección del registro NVD,cadena,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+Cotejo_CVE_fase2.csv,Rango NVD comprobado,rangos revisados individualmente,cadena,registro,"Keras 3.0.0 a 3.13.0 inclusive, Keras 3.0.0 a 3.13.1 inclusive, Keras anterior a 3.14.0",celda vacía; N/D cuando la ficha lo declara
+casos.csv,modelo,modelo del caso,cadena,registro,"M01, M03, M51",celda vacía; N/D cuando la ficha lo declara
+casos.csv,entorno,configuración del caso,cadena,registro,"E409d5760, E6610e1c8, Eef2ddbfa",celda vacía; N/D cuando la ficha lo declara
+casos.csv,repositorio,ID del repositorio HF,cadena,registro,"tblard/tf-allocine, thonyyy/pegasus_indonesian_base-finetune, timm/mobilenetv3_small_100.lamb_in1k",celda vacía; N/D cuando la ficha lo declara
+casos.csv,framework,marco de ejecución,cadena,registro,"PyTorch, TensorFlow",celda vacía; N/D cuando la ficha lo declara
+casos.csv,paquete,componente objetivo,cadena,registro,"jaraco-context, keras, transformers",celda vacía; N/D cuando la ficha lo declara
+casos.csv,cve,aviso objetivo,cadena,registro,"CVE-2024-3568, CVE-2026-11816, CVE-2026-23949",celda vacía; N/D cuando la ficha lo declara
+casos.csv,A,versión inicial,cadena,registro,"3.12.4, 4.30.2, 5.3.0",celda vacía; N/D cuando la ficha lo declara
+casos.csv,B,versión propuesta,cadena,registro,"3.14.0, 4.38.0, 6.1.0",celda vacía; N/D cuando la ficha lo declara
+casos.csv,aviso,enlace del aviso,cadena,registro,"https://github.com/advisories/GHSA-37q5-v5qm-c9v8, https://github.com/advisories/GHSA-58pv-8j8x-9vj2, https://github.com/advisories/GHSA-hqp4-2352-xf5r",celda vacía; N/D cuando la ficha lo declara
+casos.csv,rango,versiones afectadas,cadena,registro,"< 3.14.0, < 4.38.0, >=5.2.0, <6.1.0",celda vacía; N/D cuando la ficha lo declara
+casos.csv,estado,estado del ensayo,cadena,registro,"evaluado, incompleto",celda vacía; N/D cuando la ficha lo declara
+casos.csv,alerta_A,detección inicial,cadena,registro,True,celda vacía; N/D cuando la ficha lo declara
+casos.csv,alerta_B,detección posterior,cadena,registro,False,celda vacía; N/D cuando la ficha lo declara
+casos.csv,funcion_A,resultado funcional inicial,cadena,registro,correcta,celda vacía; N/D cuando la ficha lo declara
+casos.csv,funcion_B,resultado funcional posterior,cadena,registro,correcta,celda vacía; N/D cuando la ficha lo declara
+casos.csv,firma_bd,SHA-256 de la base para el par,cadena,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+casos.csv,interpretacion,lectura del reescaneo,cadena,registro,Alerta dejó de reportarse,celda vacía; N/D cuando la ficha lo declara
+casos.csv,detalle,causa de interrupción,cadena,registro,valor documentado en el archivo fuente,celda vacía; N/D cuando la ficha lo declara
+hallazgos.csv,Entorno_ID,Identificador de configuración reconstruida,cadena,entorno,41 IDs del mapa,celda vacía; N/D cuando la ficha lo declara
+hallazgos.csv,Herramienta,Emisor de la alerta,categoría,detección,Grype o DC,celda vacía; N/D cuando la ficha lo declara
+hallazgos.csv,ID,Identificador original del aviso,cadena,aviso,CVE o alias original,celda vacía; N/D cuando la ficha lo declara
+hallazgos.csv,Componente,Paquete informado,cadena,paquete,nombre o nombre:versión,celda vacía; N/D cuando la ficha lo declara
+hallazgos.csv,Version,Versión observada en el informe,cadena,versión,versión del paquete,celda vacía; N/D cuando la ficha lo declara
+hallazgos.csv,CVSS,Puntaje individual del informe,real,puntos,"[0,10]",celda vacía; N/D cuando la ficha lo declara
+hallazgos.csv,CVSS_comun,Puntaje máximo disponible del lote por CVE,real,puntos,"[0,10]",celda vacía; N/D cuando la ficha lo declara
+resultados_por_entorno.csv,Entorno_ID,Identificador de configuración reconstruida,cadena,entorno,41 IDs del mapa,celda vacía; N/D cuando la ficha lo declara
+resultados_por_entorno.csv,CVE_Grype,Identificadores elegibles de Grype,entero,CVE,≥0,celda vacía; N/D cuando la ficha lo declara
+resultados_por_entorno.csv,CVE_DC,Identificadores elegibles de Dependency-Check,entero,CVE,≥0,celda vacía; N/D cuando la ficha lo declara
+resultados_por_entorno.csv,Union,Unión de CVE elegibles,entero,CVE,≥0,celda vacía; N/D cuando la ficha lo declara
+resultados_por_entorno.csv,Cobertura_Grype,CVE de Grype divididos por la unión,real,proporción,"[0,1]",celda vacía; N/D cuando la ficha lo declara
+resultados_por_entorno.csv,Cobertura_DC,CVE de DC divididos por la unión,real,proporción,"[0,1]",celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,ID_Modelo,Clave de revisión en la muestra,cadena,modelo,M01–M80,celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,Repo_ID,Repositorio seleccionado,cadena,repositorio,organización/nombre,celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,Framework,Marco de ejecución,categoría,entorno,PyTorch o TensorFlow,celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,Categoria,Estrato de selección,categoría,modelo,"Lenguaje, Vision, Audio, Multimodal_Otras",celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,Entorno_ID,Identificador de configuración reconstruida,cadena,entorno,41 IDs del mapa,celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,Transformers_Version_Config,Versión de biblioteca declarada,cadena,versión,versión declarada o ausente,celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,Estado_Config,Estado de lectura de configuración,categoría,revisión,ok o RemoteEntryNotFoundError,celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,Requiere_Codigo_Remoto,Indicador de código remoto,categoría,revisión,"Si, No, N/D",celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,Revision_Manual,Marca de revisión manual,categoría,modelo,indicador de ficha,celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,CVE_Grype,Identificadores elegibles de Grype,entero,CVE,≥0,celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,CVE_DC,Identificadores elegibles de Dependency-Check,entero,CVE,≥0,celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,Union,Unión de CVE elegibles,entero,CVE,≥0,celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,Cobertura_Grype,CVE de Grype divididos por la unión,real,proporción,"[0,1]",celda vacía; N/D cuando la ficha lo declara
+resultados_por_modelo.csv,Cobertura_DC,CVE de DC divididos por la unión,real,proporción,"[0,1]",celda vacía; N/D cuando la ficha lo declara

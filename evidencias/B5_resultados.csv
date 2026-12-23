@@ -1,0 +1,2 @@
+Wilcoxon_W,p_Wilcoxon,biserial,p_Shapiro,solo_G,solo_DC,p_McNemar,escenario,entornos,positivos,cve,IC_prop_inf,IC_prop_sup,p_binomial,cobertura_G,cobertura_DC,diferencia_media,IC_delta_inf,IC_delta_sup,pares_sin_empate,p_signos
+0.0,9.094947017729282e-13,1.0,3.301521034412263e-08,26,0,2.9802322387695312e-08,principal,41,41,58,0.9139561637059666,1.0,4.547473508864641e-13,0.9569299264421215,0.06460511033681765,0.8923248161053038,0.8421167247386762,0.9384194734804492,41,9.094947017729282e-13

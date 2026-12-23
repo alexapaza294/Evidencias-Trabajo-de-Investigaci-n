@@ -1,0 +1,9 @@
+eslabón,interpretación operativa,estado,evidencia
+E1,Pregunta y objetivos,Íntegro,B7_matriz_objetivo_hallazgo.csv:2–5
+E2,Fundamento y definiciones,Parcial,B1_matriz_antecedentes.csv:2–9
+E3,Instrumento y protocolo,Íntegro,B2_validez_confiabilidad.md:1
+E4,Datos y procedencia,Parcial,B3_hashes_crudos.txt:1–5; insumos exportados; respaldo externo no acreditado
+E5,Procesamiento,Íntegro,B5_preparar_analizar.py; B5_bitacora.csv:2–6
+E6,Estimación y sensibilidad,Íntegro,B5_resultados.csv:2; B5_sensibilidad.csv:2–3
+E7,Visualización e interpretación,Íntegro,B6_trazabilidad.csv:2–3
+E8,"Decisión, límites y reproducción",Parcial,B4_ejecucion_limpia.md; B8_declaracion_IA.md; commit remoto pendiente

@@ -1,0 +1,3 @@
+figura,script,entrada_figura,preparación,entradas_fuente
+B6_fig1.png,B6_generar_figuras.py,B5_sensibilidad.csv,B5_preparar_analizar.py,hallazgos.csv; resultados_por_entorno.csv; resultados_por_modelo.csv; Cotejo_CVE_fase2.csv
+B6_fig2.png,B6_generar_figuras.py,datos/procesados/principal.csv,B5_preparar_analizar.py,hallazgos.csv; resultados_por_entorno.csv; resultados_por_modelo.csv; Cotejo_CVE_fase2.csv

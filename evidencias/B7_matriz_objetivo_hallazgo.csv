@@ -1,0 +1,5 @@
+OE,hallazgo,evidencia,afirmación
+OE1,80/80 modelos; 41/41 entornos,B5_resultados.csv; resultados_por_modelo.csv,Toda la muestra estuvo vinculada a un entorno con hallazgos.
+OE2,"95,69 % frente a 6,46 %",B5_resultados.csv; B6_fig1.png,Grype recuperó mayor fracción de la unión observada.
+OE3,M03 verificable; M01 y M51 incompletos,B4_resultados_brutos.csv,La actualización permitió cerrar una alerta concreta conservando la operación evaluada.
+OE4,Control devuelve 1 con dos pendientes,B4_ejecucion_limpia.md; verificar.py,La regla distingue cierres verificados y trabajos que requieren revisión.
